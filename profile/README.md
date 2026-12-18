@@ -9,6 +9,7 @@
   </p>
 
   <a href="https://www.logixwaveai.com"><img src="https://img.shields.io/badge/Website-Visit_Now-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://scanforge.logixwaveai.com"><img src="https://img.shields.io/badge/ScanForgeAI-Security_Audit-10B981?style=for-the-badge" alt="ScanForgeAI"></a>
   <a href="mailto:contact@logixwaveai.com"><img src="https://img.shields.io/badge/Email-Contact_Us-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/LogixWaveAI"><img src="https://img.shields.io/badge/GitHub-Follow_Us-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow"></a>
 </div>
@@ -20,6 +21,13 @@
 **LogixWaveAI** is a next-generation technology agency based in **Surat, India**. We are not just developers; we are **Digital Architects**. We combine the power of traditional software engineering with cutting-edge **Generative AI** to build scalable, future-proof solutions.
 
 > 💡 **"From Concept to Cloud."** — Whether it's a sleek Mobile App, a complex Enterprise Platform in .NET, or an Autonomous AI Agent using LangGraph, we build it all.
+
+---
+
+### 🛡️ **Our Products**
+
+* **[ScanForgeAI](https://scanforge.logixwaveai.com)** — Automated web security audit platform built for Indian startups, SaaS teams, and D2C brands. Run passive external checks, get a deterministic 0–100 score, plain-English business impact, copy-paste fixes, and verified active audits.
+  * **Live Platform:** [scanforge.logixwaveai.com](https://scanforge.logixwaveai.com)
 
 ---
 
